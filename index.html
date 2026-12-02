@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123c2b">
+<title>For Paridhi 💚</title>
+<style>
+:root{--deep:#123c2b;--green:#245c40;--sage:#a9c7a5;--cream:#fffaf0;--gold:#d9bd79}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at top,#285b43 0,#123c2b 52%,#09271b 100%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;min-height:100vh;overflow-x:hidden}
+main{width:min(760px,92%);margin:auto;padding:42px 0 60px;position:relative;z-index:1}
+.card{background:rgba(255,250,240,.96);color:#183b2b;border:1px solid rgba(217,189,121,.75);border-radius:28px;padding:clamp(24px,5vw,48px);box-shadow:0 24px 80px #061b1380;text-align:center}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font:11px Arial,sans-serif;color:#64866b}
+h1{font-size:clamp(42px,9vw,76px);font-weight:400;line-height:1;margin:14px 0;color:#17452f}
+h2{font-weight:400;font-size:clamp(26px,5vw,38px);margin:0 0 14px}
+p{font-size:18px;line-height:1.75}
+.script{font-style:italic;color:#547b5c}
+button{border:0;border-radius:999px;padding:14px 24px;background:#1d5237;color:white;font:15px Arial,sans-serif;cursor:pointer;transition:.2s;margin:8px}
+button:hover{transform:translateY(-2px);background:#286b48}
+button.secondary{background:transparent;color:#1d5237;border:1px solid #8eaa91}
+.hero-flower{font-size:40px;margin:10px}
+.hidden{display:none!important}
+.divider{width:70px;height:1px;background:var(--gold);margin:24px auto}
+.letter{text-align:left;max-width:570px;margin:0 auto}
+.letter p{font-size:17px}
+.photo-placeholder{border:1px dashed #8eaa91;border-radius:18px;padding:25px;margin:20px 0;color:#66816a;font:14px Arial,sans-serif}
+.reveal{background:#edf4e9;border-radius:18px;padding:20px;margin:20px 0}
+.footer{color:#d7e7d4;text-align:center;font:12px Arial,sans-serif;letter-spacing:.12em;margin-top:25px}
+.heart{position:fixed;bottom:-30px;color:#c5dfbd;opacity:.45;animation:rise linear infinite;pointer-events:none}
+@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+.sparkle{color:#b58d3e}
+#count{font-size:14px;color:#67856a;font-family:Arial,sans-serif}
+@media(prefers-reduced-motion:reduce){.heart{display:none}button{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<section class="card" id="intro">
+  <div class="eyebrow">A little something, made just for you</div>
+  <div class="hero-flower">🌿 ✨ 🌷</div>
+  <h1>For Paridhi</h1>
+  <p class="script">A tiny corner of the world, painted in your favourite green.</p>
+  <div class="divider"></div>
+  <p>There are a few things I want you to know.<br>Ready, birthday girl?</p>
+  <button onclick="show('letter')">Open your surprise 💚</button>
+  <div id="count">Made with love, just for you</div>
+</section>
+
+<section class="card hidden" id="letter">
+  <div class="eyebrow">Chapter one · A note from me</div>
+  <h2>Happy Birthday,<br><span class="script">my lovely Paridhi</span> 💚</h2>
+  <div class="divider"></div>
+  <div class="letter">
+    <p>My dearest Paridhi,</p>
+    <p>Happy birthday, pretty girl. I hope today reminds you of how loved, special, and wonderful you are. If I could, I would gather every little thing that makes you smile and give it to you all at once.</p>
+    <p>You make ordinary moments feel a little brighter. It's the little things about you — your smile, your ways, the things you say without even realising — that make you so special to me.</p>
+    <p>I hope this new year of your life is gentle with you. I hope it brings you peace when you need it, courage when things get difficult, and a thousand reasons to smile. May it grow around you beautifully, just like your favourite shade of green — full of life, hope, and new beginnings. 🌱</p>
+    <p>Thank you for being you. Never forget how precious you are, and never stop being that lovely person who makes the world feel warmer.</p>
+    <p class="script">With all my love,<br>Your favourite person ❤️</p>
+  </div>
+  <button onclick="show('reasons')">One more thing…</button>
+</section>
+
+<section class="card hidden" id="reasons">
+  <div class="eyebrow">Chapter two · Little reminders</div>
+  <h2>Reasons you're special</h2>
+  <p class="script">Tap each leaf. I saved a few reminders for you.</p>
+  <div class="reveal" id="reason">🌿 Choose a leaf to reveal a little reminder.</div>
+  <button class="secondary" onclick="reason(0)">🌱</button>
+  <button class="secondary" onclick="reason(1)">🍃</button>
+  <button class="secondary" onclick="reason(2)">☘️</button>
+  <button class="secondary" onclick="reason(3)">🌿</button>
+  <div class="divider"></div>
+  <button onclick="show('wish')">Your birthday wish ✨</button>
+</section>
+
+<section class="card hidden" id="wish">
+  <div class="eyebrow">Chapter three · Make a wish</div>
+  <div class="hero-flower">🕯️ 🎂 🕯️</div>
+  <h2>Close your eyes, Paridhi.</h2>
+  <p class="script">Think of a wish that makes your heart happy.</p>
+  <button onclick="blow()">I've made my wish 💚</button>
+  <div id="wish-reveal" class="reveal hidden">
+    <h2>May it come true. ✨</h2>
+    <p>And may this year give you more happiness than you can imagine. Happy birthday, Paridhi. 💚</p>
+    <p style="font-size:30px">🌷 🌿 💚 🌿 🌷</p>
+    <button onclick="show('final')">A final little message</button>
+  </div>
+</section>
+
+<section class="card hidden" id="final">
+  <div class="hero-flower">💚</div>
+  <div class="eyebrow">Just one last thing</div>
+  <h2>In every season,<br><span class="script">I hope you keep blooming.</span></h2>
+  <div class="divider"></div>
+  <p>Happy Birthday, Paridhi.<br>You deserve all the love in the world.</p>
+  <p class="sparkle">Forever cheering for you. ✨</p>
+  <button class="secondary" onclick="show('intro')">Read it again ↺</button>
+</section>
+<div class="footer">MADE WITH LOVE · JUST FOR PARIDHI</div>
+</main>
+<script>
+const reasons=[
+  "Your smile has a way of making a difficult day feel lighter. 💚",
+  "The little things that make you different are exactly what make you you. 🌷",
+  "You deserve kindness, calm, laughter, and every beautiful thing life can offer. ✨",
+  "I hope you never forget how special you are — today and every day. 🌿"
+];
+function show(id){document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'})}
+function reason(i){document.getElementById('reason').textContent=reasons[i]}
+function blow(){document.getElementById('wish-reveal').classList.remove('hidden')}
+for(let i=0;i<14;i++){let e=document.createElement('div');e.className='heart';e.textContent=['♥','✦','❀'][i%3];e.style.left=(Math.random()*100)+'%';e.style.animationDuration=(10+Math.random()*12)+'s';e.style.animationDelay=(-Math.random()*18)+'s';e.style.fontSize=(12+Math.random()*18)+'px';document.body.appendChild(e)}
+</script>
+</body>
+</html>
